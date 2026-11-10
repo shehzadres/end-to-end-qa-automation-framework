@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+playwright-report/
+test-results/
+playwright/.cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and coverage
+*.log
+npm-debug.log*
+coverage/
+
+# Operating system / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
